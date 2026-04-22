@@ -1,3 +1,2 @@
 # projet
-
-# ce répértoire vise à présenter mes capacités en php.
+ce répértoire vise à présenter mes capacités en php.
